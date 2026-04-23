@@ -11,5 +11,8 @@ export class NumbersCollection {
         this.data[leftIndex] = this.data[rightIndex];
         this.data[rightIndex] = leftHand;
     }
+    get length() {
+        return this.data.length;
+    }
 }
 //# sourceMappingURL=NumbersCollection.js.map

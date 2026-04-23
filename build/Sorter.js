@@ -1,12 +1,10 @@
-import { NumbersCollection } from './NumbersCollection.js';
 export class Sorter {
     collection;
     constructor(collection) {
         this.collection = collection;
-        this.collection = collection;
     }
     sort() {
-        const { length } = this.collection.data;
+        const length = this.collection.length;
         for (let i = 0; i < length; i++) {
             for (let j = 0; j < length - i - 1; j++) {
                 if (this.collection.compare(j, j + 1)) {
