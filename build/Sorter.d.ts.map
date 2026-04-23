@@ -1,0 +1,1 @@
+{"version":3,"file":"Sorter.d.ts","sourceRoot":"","sources":["../src/Sorter.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,iBAAiB,EAAE,MAAM,wBAAwB,CAAC;AAE3D,qBAAa,MAAM;IACE,UAAU,EAAE,iBAAiB;gBAA7B,UAAU,EAAE,iBAAiB;IAIhD,IAAI,IAAI,IAAI;CAUb"}
