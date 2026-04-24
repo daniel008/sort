@@ -1,4 +1,5 @@
-export declare class NumbersCollection {
+import { Sorter } from './Sorter.js';
+export declare class NumbersCollection extends Sorter {
     data: number[];
     constructor(data: number[]);
     compare(leftIndex: number, rightIndex: number): boolean;
